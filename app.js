@@ -6,23 +6,30 @@ console.log(input);
 console.log(addBtn);
 
 
-addBtn.addEventListener("click" , () =>{
     let div = document.createElement("div");
 document.body.append(div);
-div.className = "cards"
+div.className = "import"
+
+addBtn.addEventListener("click" , () =>{
+
+
+
+let inner_div = document.createElement("div");
+div.append(inner_div)
+inner_div.className = "cards"
 
 let h3 = document.createElement("h3");
 h3.innerHTML = input.value
 
-div.append(h3);
+inner_div.append(h3);
 let editBtn = document.createElement("button");
 editBtn.innerHTML = "edit"
 
 let delBtn = document.createElement("button")
 delBtn.innerHTML = "delte"
 
-div.append(editBtn);
-div.append(delBtn);
+inner_div.append(editBtn);
+inner_div.append(delBtn);
 input.value = "";
 
 editBtn.className = "buttons"
@@ -41,7 +48,7 @@ editBtn.addEventListener("click" , () =>{
 
 delBtn.addEventListener("click" , () =>{
     console.log("lcikc");
-    div.remove();
+    inner_div.remove();
     input.value = "";
 })
 
