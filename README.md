@@ -131,7 +131,9 @@ Display Posts on Screen
 
 | Home Page | Posts Loaded |
 |-----------|--------------|
-| ![](./images/home.png) | ![](./images/posts.png) |
+| <img width="1355" height="629" alt="image" src="https://github.com/user-attachments/assets/9765703d-85fc-48c2-9285-5495fe8cb7a6" />
+) | <img width="1357" height="611" alt="image" src="https://github.com/user-attachments/assets/dab7235a-cf9e-4bd1-b9dd-6328ee9cd0f1" />
+|
 
 ---
 
